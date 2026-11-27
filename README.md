@@ -1,6 +1,6 @@
 # Project 1: Scalable Web Application with ALB and Auto Scaling
 
-<img width="891" height="483" alt="459401961-fd920870-a66b-45a3-8c38-954855eff6d4" src="https://github.com/user-attachments/assets/ae5925b4-3d05-4ddd-ba31-b2dce4d4de22" />
+<img width="2576" height="1438" alt="architecture-diagram" src="https://github.com/user-attachments/assets/c0982a43-9582-4a7d-9d3c-42fe6780119d" />
 
 
 **Architecture:** EC2-based, 3-tier
