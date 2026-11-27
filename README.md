@@ -1,6 +1,5 @@
 # Project 1: Scalable Web Application with ALB and Auto Scaling
 
-![Architecture diagram]
 <img width="891" height="483" alt="459401961-fd920870-a66b-45a3-8c38-954855eff6d4" src="https://github.com/user-attachments/assets/ae5925b4-3d05-4ddd-ba31-b2dce4d4de22" />
 
 
